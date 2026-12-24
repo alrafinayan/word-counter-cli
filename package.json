@@ -1,0 +1,17 @@
+{
+  "name": "word-counter-cli",
+  "version": "1.0.0",
+  "description": "Count words, sentences, paragraphs and reading time in a text.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "text",
+    "word-count",
+    "cli",
+    "javascript"
+  ],
+  "author": "Al Rafi Nayan",
+  "license": "MIT"
+}
